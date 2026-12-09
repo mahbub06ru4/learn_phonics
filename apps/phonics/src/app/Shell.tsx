@@ -1,15 +1,15 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { Menu, X } from 'lucide-react';
+import { BarChart3, BookOpenText, CalendarDays, ClipboardCheck, Gamepad2, GraduationCap, Info, LayoutDashboard, Library, Mic, Menu, Printer, Settings as Cog, Type, Volume2, X, type LucideIcon } from 'lucide-react';
 import { useStore } from '@/lib/store';
 import { cn } from '@/lib/utils';
 
-const NAV: { to: string; en: string; bn: string }[] = [
-  { to: '/phonics', en: 'Phonics', bn: 'ফনিক্স' }, { to: '/dashboard', en: 'My Learning', bn: 'আমার শেখা' }, { to: '/curriculum', en: '100 Days', bn: '১০০ দিন' },
-  { to: '/games', en: 'Games', bn: 'গেম' }, { to: '/stories', en: 'Stories', bn: 'গল্প' }, { to: '/sounds', en: 'Sounds', bn: 'ধ্বনি' },
-  { to: '/alphabet', en: 'Alphabet', bn: 'বর্ণমালা' }, { to: '/words', en: 'Words', bn: 'শব্দ' }, { to: '/pronounce', en: 'Speak', bn: 'বলো' },
-  { to: '/assess', en: 'Assess', bn: 'মূল্যায়ন' }, { to: '/teacher', en: 'Teacher Mode', bn: 'শিক্ষক মোড' }, { to: '/worksheets', en: 'Worksheets', bn: 'ওয়ার্কশিট' },
-  { to: '/report', en: 'Report', bn: 'রিপোর্ট' }, { to: '/settings', en: 'Settings', bn: 'সেটিংস' }, { to: '/about', en: 'About', bn: 'পরিচিতি' },
+const NAV: { to: string; en: string; bn: string; icon: LucideIcon }[] = [
+  { to: '/phonics', icon: BookOpenText, en: 'Phonics', bn: 'ফনিক্স' }, { to: '/dashboard', icon: LayoutDashboard, en: 'My Learning', bn: 'আমার শেখা' }, { to: '/curriculum', icon: CalendarDays, en: '100 Days', bn: '১০০ দিন' },
+  { to: '/games', icon: Gamepad2, en: 'Games', bn: 'গেম' }, { to: '/stories', icon: Library, en: 'Stories', bn: 'গল্প' }, { to: '/sounds', icon: Volume2, en: 'Sounds', bn: 'ধ্বনি' },
+  { to: '/alphabet', icon: Type, en: 'Alphabet', bn: 'বর্ণমালা' }, { to: '/words', icon: BookOpenText, en: 'Words', bn: 'শব্দ' }, { to: '/pronounce', icon: Mic, en: 'Speak', bn: 'বলো' },
+  { to: '/assess', icon: ClipboardCheck, en: 'Assess', bn: 'মূল্যায়ন' }, { to: '/teacher', icon: GraduationCap, en: 'Teacher Mode', bn: 'শিক্ষক মোড' }, { to: '/worksheets', icon: Printer, en: 'Worksheets', bn: 'ওয়ার্কশিট' },
+  { to: '/report', icon: BarChart3, en: 'Report', bn: 'রিপোর্ট' }, { to: '/settings', icon: Cog, en: 'Settings', bn: 'সেটিংস' }, { to: '/about', icon: Info, en: 'About', bn: 'পরিচিতি' },
 ];
 
 export function Shell({ children }: { children: ReactNode }) {
@@ -34,7 +34,7 @@ export function Shell({ children }: { children: ReactNode }) {
         <nav id="menu" aria-label="Main" className={cn('border-t-2 border-line bg-white', open ? 'block' : 'hidden lg:block')}>
           <ul className="mx-auto flex max-w-6xl flex-wrap gap-1 px-4 py-2">
             {NAV.map((n) => (
-              <li key={n.to}><NavLink to={n.to} className={({ isActive }) => cn('inline-flex min-h-10 items-center rounded-xl px-3 text-sm font-bold', isActive ? 'bg-indigo text-white' : 'hover:bg-indigo-soft')}>{t(n.en, n.bn)}</NavLink></li>
+              <li key={n.to}><NavLink to={n.to} className={({ isActive }) => cn('inline-flex min-h-10 items-center gap-1.5 rounded-xl px-3 text-sm font-bold', isActive ? 'bg-indigo text-white' : 'hover:bg-indigo-soft')}><n.icon className="h-4 w-4 shrink-0" aria-hidden />{t(n.en, n.bn)}</NavLink></li>
             ))}
           </ul>
         </nav>
