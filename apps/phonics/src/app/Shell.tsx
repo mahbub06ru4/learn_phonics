@@ -43,6 +43,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <footer className="no-print border-t-2 border-line bg-white py-6 text-center text-sm font-semibold text-mute">
         <p>SkillDev Phonics — {t('A SkillDev Academy product', 'একটি SkillDev Academy পণ্য')}</p>
         <p>{t('No accounts. No tracking. Progress stays in this browser.', 'কোনো অ্যাকাউন্ট নেই। কোনো ট্র্যাকিং নেই। অগ্রগতি এই browser-এই থাকে।')}</p>
+        <p>&copy; {new Date().getFullYear()} SkillDev Academy. {t('All rights reserved.', 'সর্বস্বত্ব সংরক্ষিত।')}</p>
       </footer>
     </div>
   );
