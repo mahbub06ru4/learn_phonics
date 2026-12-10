@@ -7,7 +7,7 @@ export default function Home() {
   return (
     <div className="space-y-10">
       <section className="card bg-gradient-to-br from-indigo-soft via-white to-sky-soft text-center">
-        <img src="/skilldev-logo-horizontal.png" alt="SkillDev Academy" className="mx-auto h-14 w-auto" width="200" height="56" />
+        <img src="/skilldev-icon.png" alt="SkillDev Academy" className="mx-auto h-24 w-24" width="96" height="96" />
         <h1 className="mt-4 text-3xl sm:text-4xl">{t('Learning products by SkillDev Academy', 'SkillDev Academy-র শেখার পণ্য')}</h1>
         <p className="mx-auto mt-3 max-w-2xl text-lg font-semibold text-mute">{t('Careful, structured courses for Bangladeshi children, parents and teachers. Free to use, with no accounts and no tracking.', 'বাংলাদেশের শিশু, অভিভাবক ও শিক্ষকদের জন্য যত্নে তৈরি, ধাপে ধাপে সাজানো কোর্স। বিনামূল্যে, কোনো অ্যাকাউন্ট ছাড়া, কোনো ট্র্যাকিং ছাড়া।')}</p>
       </section>

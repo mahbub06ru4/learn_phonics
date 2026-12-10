@@ -23,7 +23,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <header className="no-print sticky top-0 z-30 border-b-2 border-line bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-2">
           <Link to="/" className="flex items-center gap-2" aria-label="SkillDev Academy">
-            <img src="/skilldev-logo-horizontal.png" alt="" className="h-9 w-auto" width="130" height="36" decoding="async" />
+            <img src="/skilldev-icon.png" alt="" className="h-10 w-10" width="40" height="40" decoding="async" />
           </Link>
           <Link to="/phonics" className="chip hidden sm:inline-flex">SkillDev Phonics</Link>
           <div className="ml-auto flex items-center gap-2">
